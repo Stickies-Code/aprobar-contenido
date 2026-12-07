@@ -306,5 +306,22 @@ window.WEEKS = [
     "copy": "Plan del 25 ☕🥐\n\nDesayuno con la vajilla Merry Christmas, el turrón en plato Flor de Navidad y la sobremesa con servilletas de bolas y lazo. La mesa puesta en un momento, y después a recoger en nada.\n\n¿Cómo es el desayuno de Navidad en tu casa? 👇\n📍 Todo en tu tienda multiprecio más cercana. Pregunta por la vajilla de Navidad Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #MesaDeNavidad #DesayunoNavidad #VajillaNavidad"
    }
   ]
+ },
+ {
+  "id": "w50",
+  "label": "7–11 dic",
+  "title": "Semana del <em>7 al 11</em> de diciembre",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "items": [
+   {"id": "p50-lun", "v": 1, "type": "post", "day": "Lunes", "date": "7 dic", "title": "La Navidad se dice con globos", "n": 4, "notes": [],
+    "copy": "Este año, la Navidad se dice con globos 🎈\n\n01 · Papá Noel de 125 cm para el salón 🎅\n02 · Árbol y cascanueces gigantes para la entrada 🎄\n03 · Letras Feliz Navidad y estrellas de los Reyes Magos ✨\n\n¿Cuál pondrías tú en casa? Cuéntanos 👇\n📍 Búscalos en tu tienda multiprecio más cercana y pregunta por los globos de Navidad Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #GlobosNavidad #DecoracionNavidad #FiestaNavidad"},
+   {"id": "s50-mar", "v": 1, "type": "story", "day": "Martes", "date": "8 dic", "title": "Puente de diciembre", "n": 3, "notes": []},
+   {"id": "p50-mie", "v": 1, "type": "post", "day": "Miércoles", "date": "9 dic", "title": "Bolsa, y listo", "n": 5, "notes": [],
+    "copy": "¿Sin tiempo para envolver? Bolsa, y listo 🎁\n\n01 · Con el lazo ya puesto 🎀\n02 · Oro y plata, para que brille ✨\n03 · Para el vino y el cava 🍾\n04 · Y para los Reyes Magos 👑\n\nMetes el regalo, cierras con el lazo y a por el siguiente.\n¿Tú eres de papel o de bolsa? 👇\n📍 Búscalas en tu tienda multiprecio más cercana y pregunta por las bolsas de regalo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #BolsasDeRegalo #RegalosDeNavidad #EnvolverRegalos"},
+   {"id": "s50-jue", "v": 1, "type": "story", "day": "Jueves", "date": "10 dic", "title": "Que no se olviden los Reyes", "n": 3, "notes": []},
+   {"id": "p50-vie", "v": 1, "type": "post", "day": "Viernes", "date": "11 dic", "title": "Ensayo general para Nochevieja", "n": 2, "notes": [],
+    "copy": "Ensayo general para Nochevieja 🥂\n\nMantel azul, vasos, platos y servilletas metalizados en oro y las doce uvas en su bolsa de la suerte. La mesa lista en un momento, y después a recoger en nada.\n\n¿Dónde tomáis las uvas este año? 👇\n📍 Todo en tu tienda multiprecio más cercana. Pregunta por la vajilla de Nochevieja Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #Nochevieja #UvasDeLaSuerte #MesaDeNochevieja"}
+  ]
  }
 ];
