@@ -323,5 +323,20 @@ window.WEEKS = [
    {"id": "p50-vie", "v": 1, "type": "post", "day": "Viernes", "date": "11 dic", "title": "Ensayo general para Nochevieja", "n": 2, "notes": [],
     "copy": "Ensayo general para Nochevieja 🥂\n\nMantel azul, vasos, platos y servilletas metalizados en oro y las doce uvas en su bolsa de la suerte. La mesa lista en un momento, y después a recoger en nada.\n\n¿Dónde tomáis las uvas este año? 👇\n📍 Todo en tu tienda multiprecio más cercana. Pregunta por la vajilla de Nochevieja Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #Nochevieja #UvasDeLaSuerte #MesaDeNochevieja"}
   ]
+ },
+ {
+  "id": "w51",
+  "label": "14–18 dic",
+  "title": "Semana del <em>14 al 18</em> de diciembre",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "items": [
+   {"id": "p51-lun", "v": 1, "type": "post", "day": "Lunes", "date": "14 dic", "title": "Hasta Papá Noel envuelve con Criscolor", "n": 3, "notes": [],
+    "copy": "Pillado en el taller 🎅\n\nHasta Papá Noel ha venido a por su papel de regalo: rayas, bolas de Navidad, estrellas, cascanueces, elfos y Reyes Magos. Este año no le falta de nada.\n\n¿Con cuál envolverías tú? Cuéntanos 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por el papel de regalo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #PapelDeRegalo #PapaNoel #EnvolverRegalos"},
+   {"id": "s51-mar", "v": 1, "type": "story", "day": "Martes", "date": "15 dic", "title": "Papá Noel ya está listo", "n": 3, "notes": []},
+   {"id": "s51-jue", "v": 1, "type": "story", "day": "Jueves", "date": "17 dic", "title": "Cuenta atrás: 8 días", "n": 3, "notes": []},
+   {"id": "p51-vie", "v": 1, "type": "post", "day": "Viernes", "date": "18 dic", "title": "Kit de última hora para envolver", "n": 5, "notes": [],
+    "copy": "¿Te pilla el 24 sin envolver? 🎁\n\n01 · Papel que brilla ✨\n02 · Celo invisible 👀\n03 · Lazos adhesivos y cinta oro 🎀\n04 · Y si no da tiempo, bolsa con lazo 🛍️\n\nGuárdatelo para el último día 📌\n📍 En tu tienda multiprecio más cercana. Pregunta por el papel y los lazos Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #EnvolverRegalos #PapelDeRegalo #UltimaHora"}
+  ]
  }
 ];
