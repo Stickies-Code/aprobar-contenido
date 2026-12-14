@@ -331,9 +331,14 @@ window.WEEKS = [
   "start": "2026-12-14",
   "end": "2026-12-20",
   "items": [
+   {"id": "p51-lun", "v": 3, "type": "post", "day": "Lunes", "date": "14 dic", "title": "Cajas redondas de Navidad", "n": 3, "notes": [],
+    "copy": "Cuando el regalo ya viene en caja 📦\n\nCajas redondas de Navidad en tres tamaños que encajan unas dentro de otras. Para dejarlas en la entrada, para el regalo del día 25 o para guardar los adornos hasta el año que viene.\n\n¿Cuáles te quedas: verdes, clásicas o de Belén? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las cajas redondas de Navidad Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #CajasDeRegalo #RegalosDeNavidad #DecoracionNavidad"},
+   {"id": "s51-mar", "v": 3, "type": "story", "day": "Martes", "date": "15 dic", "title": "Decoración para colgar", "n": 3, "notes": []},
    {"id": "p51-mie", "v": 1, "type": "post", "day": "Miércoles", "date": "16 dic", "title": "¿De quién es este regalo?", "n": 4, "notes": [],
     "copy": "¿De quién es este regalo? 🏷️\n\n01 · Cierra con pegatina: rollo de 500 pegatinas navideñas 🎄\n02 · Ponle nombre: etiquetas adhesivas, escribes y pegas ✍️\n\nLa mañana del 25, nadie abre el regalo que no es 😉\n¿Tú pones nombre o te fías de la memoria? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las etiquetas y pegatinas Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #EtiquetasRegalo #EnvolverRegalos #RegalosDeNavidad"},
-   {"id": "s51-jue", "v": 1, "type": "story", "day": "Jueves", "date": "17 dic", "title": "Cuenta atrás: 8 días", "n": 3, "notes": []}
+   {"id": "s51-jue", "v": 1, "type": "story", "day": "Jueves", "date": "17 dic", "title": "Cuenta atrás: 8 días", "n": 3, "notes": []},
+   {"id": "p51-vie", "v": 2, "type": "post", "day": "Viernes", "date": "18 dic", "title": "Amigo invisible", "n": 4, "notes": [],
+    "copy": "El regalo es secreto. La bolsa, no 🎁\n\n01 · Para la oficina: bolsa Merry Christmas con lazo de raso\n02 · Para el café con amigos: bolsa de cascanueces con lazo rojo\n\nMetes el regalo, cierras con el lazo y nadie sospecha nada 🤫\n¿A quién te ha tocado este año? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las bolsas con lazo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #AmigoInvisible #BolsasDeRegalo #RegalosDeNavidad"}
   ]
  }
 ];
