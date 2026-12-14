@@ -331,9 +331,8 @@ window.WEEKS = [
   "start": "2026-12-14",
   "end": "2026-12-20",
   "items": [
-   {"id": "p51-lun", "v": 1, "type": "post", "day": "Lunes", "date": "14 dic", "title": "Hasta Papá Noel envuelve con Criscolor", "n": 3, "notes": [],
-    "copy": "Pillado en el taller 🎅\n\nHasta Papá Noel ha venido a por su papel de regalo: rayas, bolas de Navidad, estrellas, cascanueces, elfos y Reyes Magos. Este año no le falta de nada.\n\n¿Con cuál envolverías tú? Cuéntanos 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por el papel de regalo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #PapelDeRegalo #PapaNoel #EnvolverRegalos"},
-   {"id": "s51-mar", "v": 1, "type": "story", "day": "Martes", "date": "15 dic", "title": "Papá Noel ya está listo", "n": 3, "notes": []},
+   {"id": "p51-mie", "v": 1, "type": "post", "day": "Miércoles", "date": "16 dic", "title": "¿De quién es este regalo?", "n": 4, "notes": [],
+    "copy": "¿De quién es este regalo? 🏷️\n\n01 · Cierra con pegatina: rollo de 500 pegatinas navideñas 🎄\n02 · Ponle nombre: etiquetas adhesivas, escribes y pegas ✍️\n\nLa mañana del 25, nadie abre el regalo que no es 😉\n¿Tú pones nombre o te fías de la memoria? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las etiquetas y pegatinas Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #EtiquetasRegalo #EnvolverRegalos #RegalosDeNavidad"},
    {"id": "s51-jue", "v": 1, "type": "story", "day": "Jueves", "date": "17 dic", "title": "Cuenta atrás: 8 días", "n": 3, "notes": []},
    {"id": "p51-vie", "v": 1, "type": "post", "day": "Viernes", "date": "18 dic", "title": "Kit de última hora para envolver", "n": 5, "notes": [],
     "copy": "¿Te pilla el 24 sin envolver? 🎁\n\n01 · Papel que brilla ✨\n02 · Celo invisible 👀\n03 · Lazos adhesivos y cinta oro 🎀\n04 · Y si no da tiempo, bolsa con lazo 🛍️\n\nGuárdatelo para el último día 📌\n📍 En tu tienda multiprecio más cercana. Pregunta por el papel y los lazos Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #EnvolverRegalos #PapelDeRegalo #UltimaHora"}
