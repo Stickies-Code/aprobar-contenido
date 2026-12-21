@@ -340,5 +340,16 @@ window.WEEKS = [
    {"id": "p51-vie", "v": 2, "type": "post", "day": "Viernes", "date": "18 dic", "title": "Amigo invisible", "n": 4, "notes": [],
     "copy": "El regalo es secreto. La bolsa, no 🎁\n\n01 · Para la oficina: bolsa Merry Christmas con lazo de raso\n02 · Para el café con amigos: bolsa de cascanueces con lazo rojo\n\nMetes el regalo, cierras con el lazo y nadie sospecha nada 🤫\n¿A quién te ha tocado este año? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las bolsas con lazo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #AmigoInvisible #BolsasDeRegalo #RegalosDeNavidad"}
   ]
+ },
+ {
+  "id": "w52",
+  "label": "21–25 dic",
+  "title": "Semana del <em>21 al 25</em> de diciembre",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "items": [
+   {"id": "p52-lun", "v": 1, "type": "post", "day": "Lunes", "date": "21 dic", "title": "Amigo invisible", "n": 4, "notes": ["No llegó a publicarse el 18: lo sacamos hoy, que aún quedan cenas y amigos invisibles."],
+    "copy": "El regalo es secreto. La bolsa, no 🎁\n\n01 · Para la cena de empresa: bolsa Merry Christmas con lazo de raso\n02 · Para la cena con amigos: bolsa de cascanueces con lazo rojo\n\nMetes el regalo, cierras con el lazo y nadie sospecha nada 🤫\n¿A quién te ha tocado este año? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por las bolsas con lazo Criscolor.\n\n#Criscolor #Navidad2026 #TiendaMultiprecio #CompraCerca #AmigoInvisible #BolsasDeRegalo #RegalosDeNavidad"}
+  ]
  }
 ];
