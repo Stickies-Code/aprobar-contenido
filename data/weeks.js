@@ -355,5 +355,145 @@ window.WEEKS = [
    {"id": "s52-jue", "v": 1, "type": "story", "day": "Jueves", "date": "24 dic", "title": "Feliz Nochebuena", "n": 3, "notes": ["En la 2 va la encuesta: «Todo listo ✅» / «Me falta algo 😅»."]},
    {"id": "p52-vie", "v": 1, "type": "post", "day": "Viernes", "date": "25 dic", "title": "¿Ya tienes las uvas?", "n": 4, "notes": ["Si prefieres no hablar de Nochevieja el día de Navidad, se puede publicar el sábado 26."], "copy": "¿Ya tienes las uvas? 🍇\n\n01 · Vasos Uvas de la Suerte: doce uvas, doce vasos\n02 · Gafas 2027 para la foto de las doce 🥳\n03 · Globos Happy New Year en letras doradas ✨\n\nLo del 31, listo esta semana y a disfrutar.\n¿Dónde tomáis las uvas este año? 👇\n📍 Todo en tu tienda multiprecio más cercana. Pregunta por la colección de Nochevieja Criscolor.\n\n#Criscolor #Nochevieja #UvasDeLaSuerte #FelizAño2027 #TiendaMultiprecio #CompraCerca #FiestaDeNochevieja"}
   ]
+ },
+ {
+  "id": "w53",
+  "label": "28 dic – 1 ene",
+  "title": "Semana del <em>28 de diciembre</em> al <em>1 de enero</em>",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "items": [
+   {
+    "id": "p53-lun",
+    "v": 1,
+    "type": "post",
+    "day": "Lunes",
+    "date": "28 dic",
+    "title": "Que 2027 entre con confeti",
+    "n": 3,
+    "notes": [
+     "Post solo de foto, como el de las cajas redondas o la mesa azul: el texto va en el pie."
+    ],
+    "copy": "Que 2027 entre con confeti 🎉\n\nA las doce y un segundo: giras el cañón y una lluvia de tiras doradas para todo el salón. Lo de recoger, ya mañana 😅\n\nCañones de fiesta en dorado, plata y rojo, de 30, 40 y 60 cm.\n¿Quién se encarga del cañón en tu casa? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por los cañones de fiesta Criscolor.\n\n#Criscolor #Nochevieja #FelizAño2027 #FiestaDeNochevieja #CañonDeConfeti #TiendaMultiprecio #CompraCerca"
+   },
+   {
+    "id": "s53-mar",
+    "v": 1,
+    "type": "story",
+    "day": "Martes",
+    "date": "29 dic",
+    "title": "Lista para el 31",
+    "n": 3,
+    "notes": [
+     "En la 1 va la encuesta: «Con piel 🍇» / «Sin piel 🙅»."
+    ]
+   },
+   {
+    "id": "p53-mie",
+    "v": 1,
+    "type": "post",
+    "day": "Miércoles",
+    "date": "30 dic",
+    "title": "Cristales que ni se ven",
+    "n": 3,
+    "notes": [
+     "Primer post no navideño: limpieza Criscolor."
+    ],
+    "copy": "Antes de que lleguen las visitas: cristales que ni se ven ✨\n\n01 · Limpiacristales 750 ml con pistola: pulverizas y pasas la bayeta\n02 · Limpiacristales Pro de 30 cm: una pasada y sin marcas\n\nY el día 31, que lo único que brille sea el brindis 🥂\n¿Tú eres de bayeta o de rasqueta? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por la limpieza Criscolor.\n\n#Criscolor #Limpieza #CasaLimpia #TrucosDeLimpieza #Nochevieja #TiendaMultiprecio #CompraCerca"
+   },
+   {
+    "id": "s53-jue",
+    "v": 1,
+    "type": "story",
+    "day": "Jueves",
+    "date": "31 dic",
+    "title": "Última noche del año",
+    "n": 3,
+    "notes": [
+     "En la 2 va la caja de preguntas: «¿Tu propósito para 2027?»."
+    ]
+   },
+   {
+    "id": "p53-vie",
+    "v": 1,
+    "type": "post",
+    "day": "Viernes",
+    "date": "1 ene",
+    "title": "Feliz 2027",
+    "n": 1,
+    "notes": [
+     "Post solo de foto."
+    ],
+    "copy": "Feliz 2027 ✨\n\nGracias por todo lo que hemos envuelto, decorado y celebrado juntos este año. Empezamos el nuevo con las mismas ganas (y con un café) ☕\n\n¿Qué es lo primero que vas a estrenar este año? 👇\n📍 Nos vemos en tu tienda multiprecio más cercana.\n\n#Criscolor #FelizAño2027 #AñoNuevo #TiendaMultiprecio #CompraCerca"
+   }
+  ]
+ },
+ {
+  "id": "w01",
+  "label": "4–8 ene",
+  "title": "Semana del <em>4 al 8</em> de enero",
+  "start": "2027-01-04",
+  "end": "2027-01-10",
+  "items": [
+   {
+    "id": "p01-lun",
+    "v": 1,
+    "type": "post",
+    "day": "Lunes",
+    "date": "4 ene",
+    "title": "El roscón, en su bandeja",
+    "n": 3,
+    "notes": [],
+    "copy": "El roscón, en su bandeja 👑\n\n01 · Bandeja de cartón Día de Reyes, 25 × 34 cm\n02 · Vasos y servilletas Reyes Magos en azul\n03 · Papel de regalo Reyes Magos para lo que falte por envolver 🎁\n\nEl 6 por la mañana: ¿primero los regalos o primero el roscón? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por la colección de Reyes Criscolor.\n\n#Criscolor #DiaDeReyes #ReyesMagos #RosconDeReyes #PapelDeRegalo #TiendaMultiprecio #CompraCerca"
+   },
+   {
+    "id": "s01-mar",
+    "v": 1,
+    "type": "story",
+    "day": "Martes",
+    "date": "5 ene",
+    "title": "Esta noche vienen",
+    "n": 3,
+    "notes": [
+     "En la 2 va la encuesta: «Regalos 🎁» / «Carbón 🪨»."
+    ]
+   },
+   {
+    "id": "p01-jue",
+    "v": 1,
+    "type": "post",
+    "day": "Jueves",
+    "date": "7 ene",
+    "title": "Enero: fuera humedad (HomeDRY)",
+    "n": 3,
+    "notes": [
+     "El miércoles 6 es festivo: no publicamos. Post solo de foto."
+    ],
+    "copy": "Enero: frío fuera, humedad dentro 💧\n\n01 · En el armario: antihumedad para colgar de 600 ml\n02 · En el baño: set antihumedad con recipiente y recambio de 400 g\n03 · Y en la nevera, fuera olores: absorbe olores con carbón de bambú\n\nAdiós al olor a cerrado y a la ropa que no termina de secarse.\n¿Dónde notas más la humedad en casa? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por HomeDRY de Criscolor.\n\n#Criscolor #HomeDRY #Antihumedad #Humedad #CasaOrdenada #TiendaMultiprecio #CompraCerca"
+   },
+   {
+    "id": "s01-jue",
+    "v": 1,
+    "type": "story",
+    "day": "Jueves",
+    "date": "7 ene",
+    "title": "Guardar los adornos",
+    "n": 3,
+    "notes": [
+     "En la 1 va la encuesta: «Ya lo he quitado» / «Este finde»."
+    ]
+   },
+   {
+    "id": "p01-vie",
+    "v": 1,
+    "type": "post",
+    "day": "Viernes",
+    "date": "8 ene",
+    "title": "Pintar en enero (Unitape)",
+    "n": 4,
+    "notes": [],
+    "copy": "¿Pintar en enero? Primero, la cinta 🎨\n\n01 · Cinta de carrocero Krepp: bordes rectos en rodapiés y marcos\n02 · Plástico con cinta: tapas muebles y suelo en un momento\n03 · Despegas la cinta y la línea queda perfecta ✨\n\nCinta Krepp de 18 a 60 mm y plástico con cinta de 35 a 180 cm.\n¿Qué habitación toca pintar este año? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por Unitape de Criscolor.\n\n#Criscolor #Unitape #Pintar #Bricolaje #CintaDeCarrocero #TiendaMultiprecio #CompraCerca"
+   }
+  ]
  }
 ];
