@@ -53,11 +53,13 @@ function renderWeeks() {
 }
 function renderCards() {
   $('#wkTitle').innerHTML = week.title;
+  let lastGrp = null;
   $('#main').innerHTML = week.items.map(it => {
+    const sep = it.grp && it.grp !== lastGrp ? `<h3 class="grp">${it.grp}</h3>` : ''; lastGrp = it.grp || lastGrp;
     const frames = Array.from({ length: it.n }, (_, i) =>
       `<div class="frame"><img src="/img/${it.id}-${i + 1}.jpg?v=${it.v || 1}" alt="${it.type === 'post' ? 'Diapositiva' : 'Historia'} ${i + 1} de ${it.n}" loading="lazy"><span class="n">${esc(it.n > 1 ? `${nameOf(it)}.${i + 1}` : nameOf(it))}</span></div>`).join('');
     const kind = it.type === 'post' ? `${it.n} ${it.n === 1 ? 'imagen' : 'diapositivas'}` : `${it.n} ${it.n === 1 ? 'historia' : 'historias'}`;
-    return `<article class="card ${it.type}" id="${it.id}" data-id="${it.id}">
+    return sep + `<article class="card ${it.type}" id="${it.id}" data-id="${it.id}">
       <div class="card-h"><h2><b class="code">${esc(nameOf(it))}</b> ${esc(it.day)} ${esc(longDate(it.date))} <span>· ${kind}</span></h2>
         <div class="card-r"><span class="badge" data-badge>Pendiente</span>
           <label class="up"><input type="checkbox" data-up><span class="box" aria-hidden="true"></span><span class="t">Subido</span></label></div>
