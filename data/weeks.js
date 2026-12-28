@@ -374,7 +374,7 @@ window.WEEKS = [
     "notes": [
      "Post solo de foto, como el de las cajas redondas o la mesa azul: el texto va en el pie."
     ],
-    "copy": "Que 2027 entre con confeti 🎉\n\nA las doce y un segundo: giras el cañón y una lluvia de tiras doradas para todo el salón. Lo de recoger, ya mañana 😅\n\nCañones de fiesta en dorado, plata y rojo, de 30, 40 y 60 cm.\n¿Quién se encarga del cañón en tu casa? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por los cañones de fiesta Criscolor.\n\n#Criscolor #Nochevieja #FelizAño2027 #FiestaDeNochevieja #CañonDeConfeti #TiendaMultiprecio #CompraCerca",
+    "copy": "Que 2027 entre con confeti 🎉\n\nA las doce y un segundo: giras el cañón y una lluvia de confeti metalizado de colores para todo el salón. Lo de recoger, ya mañana 😅\n\nCañón de fiesta Metalizado, de 30, 40 y 60 cm.\n¿Quién se encarga del cañón en tu casa? 👇\n📍 En tu tienda multiprecio más cercana. Pregunta por los cañones de fiesta Criscolor.\n\n#Criscolor #Nochevieja #FelizAño2027 #FiestaDeNochevieja #CañonDeConfeti #TiendaMultiprecio #CompraCerca",
     "grp": "Semana del 28 de diciembre al 1 de enero"
    },
    {
